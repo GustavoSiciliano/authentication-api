@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="docker-compose.yml" />
+    <File Path="Readme.md" />
+  </Folder>
+  <Folder Name="/tests/IntegrationTests/">
+    <File Path="tests/IntegrationTests/.gitkeep" />
+  </Folder>
+  <Folder Name="/tests/UnitTests/">
+    <File Path="tests/UnitTests/.gitkeep" />
+  </Folder>
+  <Project Path="API/API.csproj" />
+  <Project Path="Application/Application.csproj" />
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+</Solution>
